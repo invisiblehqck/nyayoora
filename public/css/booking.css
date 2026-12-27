@@ -1,0 +1,31 @@
+.diary{background:var(--parchment);border:1px solid var(--gold);border-top:8px solid var(--maroon);padding:clamp(1rem,3vw,2rem);color:var(--charcoal);min-width:0}
+.steps{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);list-style:none;padding:0 0 var(--s3);border-bottom:var(--rule);font:var(--fs-xs) var(--mono)}.steps [aria-current]{color:var(--maroon);border-bottom:2px solid var(--maroon)}
+.diary h3{color:var(--black)}.diary fieldset{border:0;padding:0;margin:0 0 var(--s4)}.diary legend{font-weight:600;margin-bottom:var(--s2)}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s2)}
+.diary .opt{display:flex;gap:var(--s2);align-items:center;margin:0;padding:var(--s3);background:var(--ivory);border:1px solid #34251D40;cursor:pointer}.opt:has(:checked){border-color:var(--maroon);box-shadow:inset 4px 0 var(--maroon)}.diary .opt input{display:inline;width:auto;min-height:0;margin:0}
+.cal-head{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);font:600 var(--fs-lg) var(--serif)}.cal-head button{padding:var(--s2) var(--s4)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;margin-top:var(--s3);text-align:center}.cal span{font:var(--fs-xs) var(--mono)}
+.cal button{padding:0;min-height:44px;background:var(--ivory);color:var(--black);border:0;border-bottom:2px solid var(--gold)}.cal button[aria-disabled=true]{opacity:.35;border-color:transparent;cursor:default;transform:none;text-decoration:line-through}.cal button[aria-pressed=true]{background:var(--maroon);color:var(--ivory)}
+#bk-err{color:var(--maroon);font-weight:600}.bk-nav{display:flex;gap:var(--s3);justify-content:space-between}#bk-next{margin-left:auto}.bk-nav [hidden]{display:none}
+.receipt{background:var(--ivory);border:3px double var(--maroon);padding:var(--s5)}.receipt dl{display:grid;grid-template-columns:auto 1fr;gap:var(--s2) var(--s4)}.receipt dt{font:var(--fs-xs) var(--mono)}.receipt dd{margin:0;overflow-wrap:anywhere}
+#book{background:var(--ivory)}#book .diary{max-width:760px}
+.bk-nav[hidden]{display:none}
+.diary{min-height:30rem}
+/* appointment chamber */
+#book.dark{background:var(--black);border-block:var(--rule)}
+.book-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:start;max-width:1180px;margin:auto}
+#book .book-grid .diary{max-width:none;margin:0}
+.book-intro2 h2{font-size:clamp(2.2rem,4.4vw,3.6rem);color:var(--ivory);text-wrap:balance}.book-intro2 h3{color:var(--gold);font-size:var(--fs-lg);margin:var(--s6) 0 var(--s2)}.book-intro2 a{color:var(--ivory)}
+.eyebrow{font:var(--fs-xs) var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 var(--s3)}
+.book-intro2 ul{list-style:none;padding:0}.book-intro2 li{border-top:1px solid #C5A15B55;padding:var(--s3) 0}
+.diary{--bg:var(--ivory);--link:var(--maroon);--heading:var(--black);background:var(--ivory)}.diary :focus-visible{outline-color:var(--maroon)!important}
+.diary .opt{min-height:56px;background:#fff}.diary .opt:has(:focus-visible){outline:3px solid var(--maroon);outline-offset:2px}
+.diary .opts.times{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}.diary .opt:has(:disabled){opacity:.45;text-decoration:line-through;cursor:not-allowed;background:var(--parchment)}
+.diary .steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;counter-reset:s;border:0}
+.steps li{counter-increment:s;border-top:4px solid #34251D26;padding-top:var(--s2);font-size:.72rem;overflow-wrap:anywhere}.steps li::before{content:counter(s);display:block;font-weight:600}
+.steps li.done{border-color:var(--gold)}.diary .steps [aria-current]{border-bottom:0;border-top-color:var(--maroon)}
+[aria-invalid=true]{border-color:var(--maroon)!important;border-width:2px}.ferr{display:block;color:var(--maroon);font-weight:600;margin-top:var(--s1)}
+#bk-title{text-wrap:balance}
+@media(max-width:1023px){.book-grid{grid-template-columns:minmax(0,1fr);max-width:720px}}
+@media(max-width:600px){#book{padding-inline:12px}.diary{padding:14px}.steps li{font-size:0}.steps li::before{font-size:.75rem}.diary .steps [aria-current]{font-size:0;border-bottom:0}.steps li[aria-current]::before{font-size:1rem}.cal{gap:1px}#bk-next{padding-inline:var(--s4)}.receipt{padding:var(--s3)}}
+.review dd{margin:0}

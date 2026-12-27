@@ -1,0 +1,107 @@
+{
+ "note": "Set \"show\" to false to hide a photograph. Files are public/ph-<id>.webp. Get permission from the people pictured before publishing.",
+ "used_elsewhere": {
+  "hero (rashmi-cut.webp) and background (court.jpg)": "photo_10_2026-12-25_11-04-19.jpg",
+  "about-portrait": "photo_8_2026-12-25_11-04-19.jpg (cropped)"
+ },
+ "gallery": [
+  {
+   "id": "rajasthan-hc",
+   "source": "photo_4_2026-12-25_11-04-19.jpg (number plate blurred)",
+   "show": true,
+   "categories": [
+    "Court Visits"
+   ],
+   "alt": "Rashmi Gupta in court robes on a rainy day outside a gate signed Rajasthan High Court",
+   "caption": "At the Rajasthan High Court gate",
+   "width": 560,
+   "height": 747
+  },
+  {
+   "id": "supreme-court",
+   "source": "original website photograph",
+   "show": true,
+   "categories": [
+    "Court Visits",
+    "Professional Journey"
+   ],
+   "alt": "Rashmi Gupta holding a case file on the steps of the Supreme Court of India",
+   "caption": "At the Supreme Court of India",
+   "width": 360,
+   "height": 480
+  },
+  {
+   "id": "blazer",
+   "source": "photo_2_2026-11-10_11-29-25.jpg",
+   "show": true,
+   "categories": [
+    "Professional Portraits"
+   ],
+   "alt": "Rashmi Gupta in a black blazer before a festive backdrop",
+   "caption": "Portrait at a festive gathering",
+   "width": 560,
+   "height": 747
+  },
+  {
+   "id": "about-chamber",
+   "source": "photo_9_2026-12-25_11-04-19.jpg (certificates and notice blurred)",
+   "show": true,
+   "categories": [
+    "Chamber & Office"
+   ],
+   "alt": "Rashmi Gupta working on a laptop at her desk",
+   "caption": "At work in the office",
+   "width": 560,
+   "height": 747
+  },
+  {
+   "id": "gathering",
+   "source": "photo_2_2026-12-25_11-04-19.jpg (cropped)",
+   "show": true,
+   "categories": [
+    "Conferences & Events"
+   ],
+   "alt": "Rashmi Gupta wearing a multicoloured scarf beside two garlanded busts",
+   "caption": "At an event",
+   "width": 560,
+   "height": 843
+  },
+  {
+   "id": "book-event",
+   "source": "photo_7_2026-12-25_11-04-19.jpg",
+   "show": true,
+   "categories": [
+    "Conferences & Events",
+    "Legal Community"
+   ],
+   "alt": "A large group, including Rashmi Gupta, some holding books, in a lit hall",
+   "caption": "Group photograph at a book event",
+   "width": 560,
+   "height": 420
+  },
+  {
+   "id": "outdoor-group",
+   "source": "photo_4_2026-11-10_11-29-25.jpg",
+   "show": true,
+   "categories": [
+    "Legal Community"
+   ],
+   "alt": "Rashmi Gupta in a group of nine people standing outdoors",
+   "caption": "A group photograph",
+   "width": 560,
+   "height": 420
+  },
+  {
+   "id": "evening",
+   "source": "photo_3_2026-12-25_11-04-19.jpg",
+   "show": true,
+   "categories": [
+    "Professional Journey"
+   ],
+   "alt": "Rashmi Gupta smiling beside a man in a navy blazer at an evening event",
+   "caption": "At an evening event",
+   "width": 560,
+   "height": 373
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "days": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "start": "10:00",
+ "end": "20:00",
+ "minutes": 30,
+ "breaks": [],
+ "holidays": [
+  "2027-01-26",
+  "2027-08-15",
+  "2027-10-02"
+ ],
+ "daysAhead": 45,
+ "types": [
+  "In person",
+  "Online"
+ ],
+ "areas": [
+  "Commercial and arbitration",
+  "Cheque bounce and recovery",
+  "Consumer",
+  "Criminal",
+  "Civil and property",
+  "Family and matrimonial",
+  "Writs and constitutional",
+  "Service and labour"
+ ],
+ "services": [
+  [
+   "Legal consultation",
+   "A discussion of your matter and the questions you have."
+  ],
+  [
+   "Case assessment",
+   "Reviewing documents and facts to identify issues and gaps."
+  ],
+  [
+   "Legal documentation",
+   "Preparing and organising documents, applications and petitions."
+  ],
+  [
+   "Agreement review",
+   "Reading agreements and pointing out terms that need attention."
+  ],
+  [
+   "Legal notices",
+   "Drafting notices and replies."
+  ],
+  [
+   "Court representation",
+   "Appearing and arguing in matters before the courts."
+  ],
+  [
+   "Litigation support",
+   "Legal research, chronologies and hearing files."
+  ],
+  [
+   "Legal advisory",
+   "Explaining options, procedure and risks in clear language."
+  ]
+ ],
+ "visits": [
+  "Initial consultation",
+  "Follow-up consultation"
+ ],
+ "contact": [
+  "Phone call",
+  "Email"
+ ],
+ "chamber": {
+  "name": "Rashmi Gupta",
+  "address": "E-2 Block, Molarband Extension, Badarpur, New Delhi 110044 (in front of Gupta Paints and Hardware Store)",
+  "map": "https://maps.app.goo.gl/QtAYmiGk4oW5UaPP7",
+  "phones": [
+   "89206 89976",
+   "88512 48119"
+  ],
+  "emails": [
+   "guptarashmi246@gmail.com",
+   "satyamgupta97180@gmail.com"
+  ],
+  "hours": "Monday to Saturday, 10:00 am to 8:00 pm (IST)",
+  "whatsapp": "918920689976",
+  "social": {
+   "LinkedIn": "https://www.linkedin.com/in/rashmi-gupta-98b13027b",
+   "Facebook": "https://www.facebook.com/share/1Mi7MuVcEM/"
+  },
+  "courts": [
+   {
+    "name": "Saket District Court",
+    "number": "542"
+   },
+   {
+    "name": "Delhi High Court",
+    "number": "202"
+   }
+  ]
+ }
+}

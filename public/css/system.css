@@ -1,0 +1,39 @@
+/* Breakpoints (media queries cannot read variables): 480 phone, 768 tablet, 1024 laptop, 1280 desktop */
+:root{
+ --black:#111110;--walnut:#34251D;--gold:#C5A15B;--parchment:#EAE3D5;--ivory:#F5F1E8;--maroon:#681F28;--charcoal:#292725;--yellow:#F5DC00;
+ --bg:var(--ivory);--surface:var(--parchment);--text:var(--charcoal);--heading:var(--black);--link:var(--maroon);
+ --serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+ --fs-xs:.8125rem;--fs-sm:.9375rem;--fs-md:1.0625rem;--fs-lg:1.375rem;--fs-h3:1.75rem;--fs-h2:clamp(2.25rem,4vw,3.25rem);--fs-h1:clamp(3.25rem,9vw,7rem);
+ --s1:.25rem;--s2:.5rem;--s3:.75rem;--s4:1rem;--s5:1.5rem;--s6:2rem;--s7:3rem;--s8:4rem;--s9:6rem;
+ --gutter:clamp(1.25rem,6vw,6rem);--section:clamp(3.5rem,9vw,7rem);--measure:68ch;
+ --radius:2px;--pill:99px;--line:1px solid #34251D40;--rule:3px double var(--gold);--shadow:0 18px 40px -24px #11111080;
+ /* Motion: fast for feedback, base for panels, slow for one hero reveal. Move only transform and opacity. */
+ --t-fast:150ms;--t-base:300ms;--t-slow:900ms;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:var(--fs-md)/1.65 var(--sans)}
+h1,h2,h3,.logo{font-family:var(--serif);font-weight:600;line-height:1.1;color:var(--heading);margin:0 0 var(--s5)}
+h1{font-size:var(--fs-h1)}h2{font-size:var(--fs-h2)}h3{font-size:var(--fs-h3)}
+p,li{max-width:var(--measure)}a{color:var(--link);text-underline-offset:.2em}
+.lead{font-size:var(--fs-lg)}.ref{font:var(--fs-xs)/1.4 var(--mono)}
+hr,.rule{border:0;border-top:var(--rule);margin:var(--s6) 0}
+.dark{--bg:var(--walnut);--text:var(--ivory);--heading:var(--ivory);--link:var(--gold);background:var(--bg);color:var(--text)}
+.doc{background:var(--surface);border:var(--line);border-left:3px double var(--maroon);border-radius:var(--radius);padding:var(--s5)}
+.btn,button{display:inline-block;min-height:48px;padding:var(--s3) var(--s6);border:1px solid var(--maroon);border-radius:var(--radius);background:var(--maroon);color:var(--ivory);font:600 var(--fs-sm)/1.4 var(--sans);text-decoration:none;cursor:pointer;transition:transform var(--t-fast) var(--ease)}
+.btn:hover,button:hover{transform:translateY(-2px)}button:disabled{opacity:.5;cursor:wait;transform:none}
+.btn--gold{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.btn--ghost{background:none;border-color:currentColor;color:var(--link)}
+.btn--seal{background:var(--black);border-color:var(--black);border-radius:var(--pill);box-shadow:var(--shadow)}
+label{display:block;margin:var(--s4) 0;font-weight:600;font-size:var(--fs-sm)}
+input,select,textarea{font:400 1rem var(--sans);min-height:48px;padding:var(--s3);color:var(--black);background:#fff;border:var(--line);border-bottom:2px solid var(--walnut);border-radius:var(--radius);max-width:100%}
+label>input,label>select,label>textarea{display:block;width:100%;margin-top:var(--s1)}
+:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}.dark :focus-visible{outline-color:var(--yellow)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* NYAYOORA logo system */
+.logo{display:flex;align-items:center;gap:var(--s3)}.logo .bn{height:44px;width:auto}.logo .bw{display:block;height:19px;width:auto}
+.logo small{display:block;margin-top:5px;font:var(--fs-xs) var(--sans);color:var(--gold)}
+.brand-full{display:block;width:min(100%,340px);height:auto;margin:0 auto var(--s4) 0;border-radius:var(--radius)}
+.bk-brand{display:flex;align-items:center;gap:var(--s3);background:var(--black);border-bottom:2px solid var(--gold);padding:var(--s3) var(--s4);margin-bottom:var(--s4)}.bk-brand img{height:42px;width:auto}.bk-brand .bw{height:18px}
+@media(max-width:480px){.logo{gap:var(--s2)}.logo .bn{height:34px}.logo .bw{height:15px}.logo small{font-size:.7rem}}
+@media(max-width:420px){header.nav .logo small{display:none}header.nav .logo .bn{height:30px}header.nav .logo .bw{height:14px}header.nav #nav-toggle{flex:none;padding-inline:var(--s4)}}

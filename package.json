@@ -1,0 +1,13 @@
+{
+ "name": "rashmi-gupta-site",
+ "private": true,
+ "engines": {
+  "node": ">=22.13"
+ },
+ "scripts": {
+  "start": "node --env-file-if-exists=.env server.js",
+  "test": "node --test",
+  "lint": "for f in server.js lib/*.js public/js/*.js test/*.js scripts/*.js; do node --check $f || exit 1; done",
+  "backup": "node --env-file-if-exists=.env scripts/backup.js"
+ }
+}

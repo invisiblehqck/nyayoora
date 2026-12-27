@@ -1,0 +1,16 @@
+/* flashlight: add data-torch to any dark section; --dark sets strength */
+[data-torch]{position:relative;--x:72%;--y:30%;--dark:.88}
+.torch{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity var(--t-base);
+ background:radial-gradient(circle at var(--x) var(--y),#ffd98a1f 0,transparent 110px,rgb(5 5 4/calc(var(--dark)*.45)) 230px,rgb(5 5 4/var(--dark)) 380px)}
+.lit>.torch{opacity:1}.lit:has(.files :focus-visible)>.torch{opacity:0}
+.ch.lit .ch-court{opacity:.5!important}.ch .torch{z-index:1}.ch .ch-note{z-index:0}.ch .ch-copy{z-index:2}
+#areas{--dark:.8;--x:30%;--y:240px}
+.torch-btn{position:absolute;z-index:3;right:var(--gutter);bottom:var(--s3);min-height:44px;padding:var(--s2) var(--s4);background:var(--black);border:1px solid var(--gold);border-radius:var(--pill);color:var(--gold);font:var(--fs-xs) var(--mono)}
+.cta-sec{background:var(--ivory);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:var(--s8);align-items:center}
+.cta-sec h2{font-size:clamp(2.4rem,6vw,5rem);text-transform:uppercase;color:var(--black)}.cta-sec .btn--seal{background:linear-gradient(#3a3a38,#000 55%);box-shadow:inset 0 1px #fff5,var(--shadow);text-transform:uppercase;letter-spacing:.06em}
+.cta-sec svg{width:100%;max-width:340px;justify-self:center;filter:drop-shadow(0 24px 24px #11111033)}
+#bk-modal{width:min(96%,760px);max-height:92dvh;padding:0;overflow:auto;background:var(--parchment)}
+#bk-modal .bar{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;background:var(--parchment);padding:var(--s2)}
+.mfx .btn:hover{transform:none}.mfx .btn{transition:none}
+@media(max-width:768px){.cta-sec{grid-template-columns:minmax(0,1fr)}.cta-sec svg{max-width:200px}}
+@media(prefers-reduced-motion:reduce){.torch,.torch-btn{display:none}}

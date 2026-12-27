@@ -1,0 +1,76 @@
+[
+ {
+  "category": "General legal assistance",
+  "items": [
+   [
+    "How does a legal consultation work?",
+    "You describe the matter, the relevant papers are reviewed and possible next steps are discussed. The process depends on the facts, and no outcome is promised."
+   ],
+   [
+    "What information should I prepare before a consultation?",
+    "A short list of events with dates, any notice, order, agreement or correspondence, and your questions. Please do not upload documents to this website."
+   ]
+  ]
+ },
+ {
+  "category": "Consumer protection",
+  "items": [
+   [
+    "How can I raise a consumer complaint?",
+    "Keep the bill, payment proof and your written complaint to the seller or service provider. A complaint under the Consumer Protection Act, 2019 can be filed with the appropriate Consumer Commission, including online through the e-Jagriti portal. A time limit of two years from when the cause of action arose generally applies, so seek advice early."
+   ]
+  ]
+ },
+ {
+  "category": "Commercial and arbitration",
+  "items": [
+   [
+    "What is arbitration?",
+    "A way of resolving a dispute before a neutral arbitrator instead of a regular civil court, usually because the parties agreed to it in their contract. In India it is governed mainly by the Arbitration and Conciliation Act, 1996."
+   ]
+  ]
+ },
+ {
+  "category": "Cheque bounce and recovery",
+  "items": [
+   [
+    "What should I do if a cheque is dishonoured?",
+    "Keep the cheque and the bank’s return memo and act quickly. For action under section 138 of the Negotiable Instruments Act, a written demand notice must generally be sent within 30 days of learning of the dishonour. The drawer then has 15 days from receiving it to pay, after which a complaint generally has to be filed within one month. Other conditions apply, so take advice on your facts."
+   ]
+  ]
+ },
+ {
+  "category": "Consultation and appointment",
+  "items": [
+   [
+    "How can I request a consultation?",
+    "Use the appointment form: choose the consultation type, practice area, date and time, add your details and review them before sending."
+   ],
+   [
+    "Can I request an online consultation?",
+    "Yes, select Online in the form. The arrangement is confirmed with you before the appointment."
+   ],
+   [
+    "How will my appointment be confirmed?",
+    "A request stays pending until the chamber confirms it by your preferred method. Sending a request does not create an advocate-client relationship."
+   ],
+   [
+    "Can I reschedule or cancel an appointment?",
+    "Call or email with your reference number as early as you can. A new time depends on availability."
+   ]
+  ]
+ },
+ {
+  "category": "Fees and communication",
+  "items": [
+   [
+    "What are the consultation fees?",
+    "Fees depend on the matter and the court. Ask before you decide to proceed."
+   ],
+   [
+    "How can I communicate with the chamber?",
+    "By phone, email or WhatsApp, using the details in the Contact section."
+   ]
+  ]
+ }
+]

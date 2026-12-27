@@ -1,0 +1,21 @@
+#areas{background:var(--walnut);color:var(--ivory)}#areas>h2{color:var(--ivory)}
+.files{list-style:none;padding:0;margin:var(--s7) 0 0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s7) var(--s5);align-items:start}
+.file{grid-column:span 5;max-width:none}.file:nth-child(4n+1),.file:nth-child(4n){grid-column:span 7}
+.folder{position:relative;background:var(--gold);padding:var(--s2);border-radius:0 var(--radius) var(--radius);transition:transform var(--t-base) var(--ease),box-shadow var(--t-base);color:var(--charcoal)}
+.folder:hover{transform:translateY(-6px);box-shadow:0 24px 40px -18px #000}
+.tab{position:absolute;bottom:100%;left:0;background:inherit;padding:6px var(--s5);font:var(--fs-xs) var(--mono);color:var(--black);border-radius:6px 6px 0 0}
+.paper{position:relative;padding:var(--s5) var(--s5) var(--s5) var(--s7);background:var(--parchment) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E")}
+.paper::before{content:"";position:absolute;inset:0 auto 0 var(--s5);border-left:3px double var(--maroon)}
+.paper h3{margin:0 0 var(--s3);color:var(--black)}.paper a:not(.btn){color:var(--maroon)}
+.paper summary{cursor:pointer;color:var(--maroon);font-weight:600;padding:var(--s3) 0}
+.sheet{border-top:1px solid var(--gold);padding-top:var(--s4)}.sheet ul{padding-left:1.1em}
+.stamp{float:right;margin:0 0 var(--s2) var(--s3);border:2px solid var(--maroon);color:var(--maroon);padding:2px 8px;font:var(--fs-xs) var(--mono);transform:rotate(-7deg)}
+.t1 .paper{background-color:var(--ivory)}.t2 .tab{left:auto;right:0}.t2 .paper h3{border-bottom:var(--rule);padding-bottom:var(--s2)}
+.t3 .folder{background:var(--maroon)}.t3 .tab{left:30%;color:var(--ivory)}
+.t4 .paper{background-image:repeating-linear-gradient(transparent 0 31px,#34251d22 31px 32px)}
+.t5 .folder{background:var(--black)}.t5 .tab{color:var(--gold)}
+.photo{display:block;height:110px;margin-bottom:var(--s4);background:url(/court.jpg) center/cover;filter:sepia(.8) contrast(1.1);border:6px solid var(--ivory)}
+.t6 .paper{border:6px double var(--gold)}.t7 .tab{left:auto;right:20%}.t7 .paper{background-color:var(--ivory)}
+.t8 .paper{clip-path:polygon(0 0,calc(100% - 32px) 0,100% 32px,100% 100%,0 100%)}
+@media(max-width:800px){.file,.file:nth-child(n){grid-column:1/-1}.tab{font-size:.75rem}}
+@media(min-width:801px){.files{align-items:stretch}.file{display:flex}.folder{flex:1;display:flex;flex-direction:column}.folder .paper{flex:1}}

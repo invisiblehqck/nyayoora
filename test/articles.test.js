@@ -1,0 +1,25 @@
+const test=require('node:test'),assert=require('node:assert'),{spawn}=require('child_process'),fs=require('fs'),os=require('os'),path=require('path');
+const U='http://localhost:3801',PW='test-password-123';let server,Cookie='';
+const call=(u,method='GET',body)=>fetch(U+u,{method,headers:{'Content-Type':'application/json',Cookie},body:body&&JSON.stringify(body)});
+const home=async()=>(await call('/')).text();
+const png='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==';
+const art={title:'TEST <script>x</script>',summary:'Test summary',category:'Legal Awareness',author:'Tester',published_on:'2026-12-01',body:'## Head\n\nTest body',status:'Draft',cover:png};
+test.before(async()=>{server=spawn(process.execPath,['server.js'],{env:{PATH:process.env.PATH,PORT:3801,ADMIN_PASSWORD:PW,DB_PATH:path.join(fs.mkdtempSync(path.join(os.tmpdir(),'a-')),'a.db')}});
+  for(;;){try{await call('/api/config');break}catch{await new Promise(r=>setTimeout(r,100))}}});
+test.after(()=>server.kill());
+test('articles: empty state, drafts hidden, publish, unpublish, delete',async()=>{
+  assert.match(await home(),/Coming Soon/);
+  assert.equal((await call('/api/admin/articles','POST',art)).status,401);
+  Cookie=(await call('/api/admin/login','POST',{password:PW})).headers.get('set-cookie').split(';')[0];
+  assert.equal((await call('/api/admin/articles','POST',{...art,status:'Published',body:''})).status,400);
+  assert.equal((await call('/api/admin/articles','POST',{...art,cover:'data:image/png;base64,aGVsbG8='})).status,400);
+  const {id}=await(await call('/api/admin/articles','POST',art)).json();
+  assert.match(await home(),/Coming Soon/);
+  for(const u of ['/articles/','/article-cover/'])assert.equal((await call(u+id)).status,404);
+  assert.equal((await call('/api/admin/articles/'+id,'PUT',{...art,cover:'',status:'Published'})).status,200);
+  let h=await home();assert.doesNotMatch(h,/Coming Soon|<script>x/);assert.match(h,/TEST &lt;script&gt;/);assert.match(h,/1 min read/);
+  assert.match(await(await call('/articles/'+id)).text(),/<h2>Head<\/h2>/);
+  assert.equal((await call('/article-cover/'+id)).headers.get('content-type'),'image/png');
+  await call('/api/admin/articles/'+id,'PUT',{...art,cover:'',status:'Draft'});
+  assert.match(await home(),/Coming Soon/);
+  assert.equal((await call('/api/admin/articles/'+id,'DELETE')).status,200)});
